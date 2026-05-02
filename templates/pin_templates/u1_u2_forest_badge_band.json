@@ -1,0 +1,94 @@
+{
+  "id": "u1_u2_forest_badge_band",
+  "label": "U1/U2 Forest Badge Band",
+  "description": "Cartoon hills background with a forest-green center band and easy recipe badge.",
+  "canvas": {
+    "width": 1000,
+    "height": 1500,
+    "background": "#d6f4ff"
+  },
+  "scene": {
+    "type": "cartoon_hills",
+    "variant": "split"
+  },
+  "layout": {
+    "top_image": {
+      "enabled": true,
+      "source": "u1",
+      "x": 0,
+      "y": 0,
+      "width": 1000,
+      "height": 690
+    },
+    "text_band": {
+      "x": 0,
+      "y": 690,
+      "width": 1000,
+      "height": 190,
+      "background": "#e723b2",
+      "border_color": "#ffffff",
+      "border_width": 4,
+      "radius": 0
+    },
+    "text_badge": {
+      "enabled": true,
+      "text": "Easy recipe",
+      "x": 0,
+      "y": 0,
+      "absolute_y": 834,
+      "width": 475,
+      "height": 58,
+      "radius": 14,
+      "gap": 6,
+      "background": "#8f3f1f",
+      "fill": "#ffffff",
+      "border_color": "#8f3f1f",
+      "border_width": 0,
+      "font_size": 34,
+      "font_family": "Lilita One"
+    },
+    "bottom_image": {
+      "enabled": true,
+      "source": "u2",
+      "x": 0,
+      "y": 880,
+      "width": 1000,
+      "height": 620
+    },
+    "accent_text": {}
+  },
+  "image": {
+    "brightness": 1.04,
+    "contrast": 1.12,
+    "color": 1.08,
+    "sharpness": 1.18
+  },
+  "text": {
+    "font_family": "Lilita One",
+    "font_path": "templates/fonts/LilitaOne-Regular.ttf",
+    "uppercase": true,
+    "max_words": 8,
+    "max_lines": 2,
+    "font_size_max": 112,
+    "font_size_min": 46,
+    "min_visual_width_ratio": 0.46,
+    "fill": "#f8f8f8",
+    "stroke_fill": "#111111",
+    "stroke_width": 5,
+    "shadow_fill": "#111111",
+    "shadow_offset": [
+      0,
+      0
+    ],
+    "align": "center",
+    "line_spacing": 1.02,
+    "safe_padding_x": 86,
+    "safe_padding_y": 24
+  },
+  "export": {
+    "format": "JPEG",
+    "quality": 90,
+    "optimize": true,
+    "progressive": true
+  }
+}

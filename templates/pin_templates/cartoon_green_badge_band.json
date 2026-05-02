@@ -1,0 +1,91 @@
+{
+  "id": "cartoon_green_badge_band",
+  "label": "Cartoon Green Badge Band",
+  "description": "Cartoon hills background with rounded green center band and white easy recipe badge.",
+  "canvas": {
+    "width": 1000,
+    "height": 1500,
+    "background": "#eafcff"
+  },
+  "scene": {
+    "type": "cartoon_hills",
+    "variant": "split"
+  },
+  "layout": {
+    "top_image": {
+      "enabled": true,
+      "source": "u1",
+      "x": 0,
+      "y": 0,
+      "width": 1000,
+      "height": 665
+    },
+    "text_band": {
+      "x": 0,
+      "y": 665,
+      "width": 1000,
+      "height": 205,
+      "background": "#74ab2b",
+      "border_color": "#111111",
+      "border_width": 3,
+      "radius": 42
+    },
+    "text_badge": {
+      "enabled": true,
+      "text": "easy recipe",
+      "width": 450,
+      "height": 56,
+      "radius": 28,
+      "absolute_y": 838,
+      "gap": 0,
+      "background": "#ffffff",
+      "border_color": "#111111",
+      "border_width": 3,
+      "fill": "#111111",
+      "font_size": 36,
+      "font_family": "Arial Black"
+    },
+    "bottom_image": {
+      "enabled": true,
+      "source": "u2",
+      "x": 0,
+      "y": 870,
+      "width": 1000,
+      "height": 630
+    },
+    "accent_text": {
+      "fill": "#ffd21a",
+      "stroke_fill": "#111111",
+      "font_size": 116,
+      "enabled": false
+    }
+  },
+  "text": {
+    "font_family": "Impact",
+    "font_path": "templates/fonts/LilitaOne-Regular.ttf",
+    "uppercase": true,
+    "max_words": 7,
+    "max_lines": 2,
+    "font_size_max": 78,
+    "font_size_min": 46,
+    "min_visual_width_ratio": 0.46,
+    "fill": "#f7f7f7",
+    "stroke_fill": "#f7f7f7",
+    "stroke_width": 0,
+    "shadow_fill": "#111111",
+    "shadow_offset": [
+      0,
+      0
+    ],
+    "align": "center",
+    "line_spacing": 1.08,
+    "safe_padding_x": 34,
+    "safe_padding_y": 24
+  },
+  "export": {
+    "format": "JPEG",
+    "quality": 90,
+    "optimize": true,
+    "progressive": true
+  }
+}

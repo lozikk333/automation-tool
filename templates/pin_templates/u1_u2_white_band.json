@@ -1,0 +1,66 @@
+{
+  "id": "u1_u2_white_band",
+  "label": "U1/U2 White Band",
+  "description": "Previous clean split layout with white center title band.",
+  "canvas": {
+    "width": 1000,
+    "height": 1500,
+    "background": "#ffffff"
+  },
+  "layout": {
+    "top_image": {
+      "source": "u1",
+      "x": 0,
+      "y": 0,
+      "width": 1000,
+      "height": 620
+    },
+    "text_band": {
+      "x": 0,
+      "y": 620,
+      "width": 1000,
+      "height": 270,
+      "background": "#ffffff",
+      "border_color": "#ffffff",
+      "border_width": 0
+    },
+    "bottom_image": {
+      "source": "u2",
+      "x": 0,
+      "y": 890,
+      "width": 1000,
+      "height": 610
+    }
+  },
+  "image": {
+    "brightness": 1.04,
+    "contrast": 1.12,
+    "color": 1.08,
+    "sharpness": 1.18
+  },
+  "text": {
+    "font_family": "Lilita One",
+    "font_path": "templates/fonts/LilitaOne-Regular.ttf",
+    "uppercase": true,
+    "max_words": 8,
+    "max_lines": 3,
+    "font_size_max": 92,
+    "font_size_min": 44,
+    "min_visual_width_ratio": 0.46,
+    "fill": "#cd4c07",
+    "stroke_fill": "#cd4c07",
+    "stroke_width": 0,
+    "shadow_fill": "#9e3406",
+    "shadow_offset": [3, 4],
+    "align": "center",
+    "line_spacing": 1.22,
+    "safe_padding_x": 90,
+    "safe_padding_y": 44
+  },
+  "export": {
+    "format": "JPEG",
+    "quality": 90,
+    "optimize": true,
+    "progressive": true
+  }
+}

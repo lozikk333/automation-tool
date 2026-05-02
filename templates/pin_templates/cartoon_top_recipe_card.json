@@ -1,0 +1,72 @@
+{
+  "id": "cartoon_top_recipe_card",
+  "label": "Cartoon Top Recipe Card",
+  "description": "Single U1 food image background with rounded white recipe title card at the top.",
+  "canvas": {
+    "width": 1000,
+    "height": 1500,
+    "background": "#eafcff"
+  },
+  "layout": {
+    "top_image": {
+      "enabled": true,
+      "source": "u1",
+      "x": 0,
+      "y": 0,
+      "width": 1000,
+      "height": 1500
+    },
+    "text_band": {
+      "x": 92,
+      "y": 48,
+      "width": 816,
+      "height": 240,
+      "background": "#fbffff",
+      "border_color": "#202020",
+      "border_width": 3,
+      "radius": 44
+    },
+    "bottom_image": {
+      "enabled": false
+    },
+    "text_badge": {
+      "background": "#ffffff",
+      "fill": "#111111"
+    },
+    "accent_text": {}
+  },
+  "image": {
+    "brightness": 1.04,
+    "contrast": 1.12,
+    "color": 1.08,
+    "sharpness": 1.18
+  },
+  "text": {
+    "font_family": "Arimo",
+    "font_path": "templates/fonts/Arimo-Bold.ttf",
+    "uppercase": false,
+    "max_words": 8,
+    "max_lines": 2,
+    "font_size_max": 76,
+    "font_size_min": 34,
+    "min_visual_width_ratio": 0.46,
+    "fill": "#1f7a16",
+    "stroke_fill": "#1f7a16",
+    "stroke_width": 0,
+    "shadow_fill": "#1f7a16",
+    "shadow_offset": [
+      0,
+      0
+    ],
+    "align": "center",
+    "line_spacing": 1.04,
+    "safe_padding_x": 70,
+    "safe_padding_y": 54
+  },
+  "export": {
+    "format": "JPEG",
+    "quality": 90,
+    "optimize": true,
+    "progressive": true
+  }
+}

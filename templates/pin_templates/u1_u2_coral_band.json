@@ -1,0 +1,69 @@
+{
+  "id": "u1_u2_coral_band",
+  "label": "U1/U2 Coral Band",
+  "description": "U1 top, coral center title band, U2 bottom. Matches the viral food split-pin style.",
+  "canvas": {
+    "width": 1000,
+    "height": 1500,
+    "background": "#ffffff"
+  },
+  "layout": {
+    "top_image": {
+      "source": "u1",
+      "x": 0,
+      "y": 0,
+      "width": 1000,
+      "height": 650
+    },
+    "text_band": {
+      "x": 0,
+      "y": 650,
+      "width": 1000,
+      "height": 250,
+      "background": "#441aff",
+      "border_color": "#ffffff",
+      "border_width": 4
+    },
+    "bottom_image": {
+      "source": "u2",
+      "x": 0,
+      "y": 900,
+      "width": 1000,
+      "height": 600
+    }
+  },
+  "image": {
+    "brightness": 1.05,
+    "contrast": 1.14,
+    "color": 1.1,
+    "sharpness": 1.2
+  },
+  "text": {
+    "font_family": "Lilita One",
+    "font_path": "templates/fonts/LilitaOne-Regular.ttf",
+    "uppercase": true,
+    "max_words": 8,
+    "max_lines": 3,
+    "font_size_max": 92,
+    "font_size_min": 44,
+    "min_visual_width_ratio": 0.46,
+    "fill": "#fafafa",
+    "stroke_fill": "#111111",
+    "stroke_width": 4,
+    "shadow_fill": "#aa2d20",
+    "shadow_offset": [
+      3,
+      5
+    ],
+    "align": "center",
+    "line_spacing": 1.18,
+    "safe_padding_x": 96,
+    "safe_padding_y": 34
+  },
+  "export": {
+    "format": "JPEG",
+    "quality": 90,
+    "optimize": true,
+    "progressive": true
+  }
+}

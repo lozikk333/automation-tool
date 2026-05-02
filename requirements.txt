@@ -6,7 +6,7 @@ pillow==10.4.0
 requests==2.31.0
 httpx==0.25.2
 python-dotenv==1.0.0
-pydantic==2.5.2
+pydantic==2.10.3
 python-multipart==0.0.6
 gspread==6.1.2
 google-auth==2.29.0
